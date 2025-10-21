@@ -1,0 +1,4 @@
+File: defect4_report
+Center: (564.58, 549.04)
+Defect count: 0
+

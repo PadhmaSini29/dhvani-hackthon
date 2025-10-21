@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Dataset and large files
+data/
+!data/README.md        # keep small readme if you want
+
+# Model outputs
+runs/
+reports/figures/
+reports/flowcharts/
+reports/submission.md
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

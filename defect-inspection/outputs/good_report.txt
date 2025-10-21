@@ -1,0 +1,4 @@
+File: good_report.txt
+Center: (564.85, 549.20)
+Defect count: 0
+

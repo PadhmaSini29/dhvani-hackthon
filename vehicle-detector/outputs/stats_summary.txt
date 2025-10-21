@@ -1,0 +1,6 @@
+Total valid XMLs: 3003
+Total objects: 12592
+car: 5476
+bus: 3340
+motorbike: 2284
+truck: 1492

@@ -1,0 +1,7 @@
+File: defect1_report
+Center: (564.75, 549.17)
+Defect count: 3
+
+1. flash  | angle= 201.5°, dev=-11.30px, xy=(374.9,474.4)
+2. cut    | angle= 185.5°, dev=+3.02px, xy=(346.8,528.2)
+3. cut    | angle= 217.5°, dev=+1.95px, xy=(393.4,417.7)
