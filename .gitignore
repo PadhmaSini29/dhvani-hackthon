@@ -1,31 +1,28 @@
-# Python
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
-*.log
-*.tmp
-*.ipynb_checkpoints/
 
 # Virtual environment
+venv/
 .venv/
 env/
-venv/
-ENV/
 
-# Dataset and large files
+# Dataset and outputs
 data/
-!data/README.md        # keep small readme if you want
-
-# Model outputs
+outputs/
 runs/
-reports/figures/
-reports/flowcharts/
-reports/submission.md
+reports/
+vehicle-detector/outputs/
+defect-inspection/outputs/
+bee_trajectory_project/outputs/
 
-# Jupyter
-*.ipynb_checkpoints/
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.h5
 
-# OS files
+# System files
 .DS_Store
 Thumbs.db
